@@ -11,7 +11,7 @@ const Footer = () => {
 						<div className="inline-block bg-white p-3 rounded-2xl shadow-md border border-white/10 mb-2">
 							<img
 								src={FOOTER_DATA.brand.logo}
-								alt="PRIARA school Of beauty and salon"
+								alt="PRIARA SCHOOL OF BEAUTY AND SALON"
 								className="h-24 md:h-28 w-auto object-contain rounded-lg"
 							/>
 						</div>

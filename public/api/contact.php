@@ -19,7 +19,7 @@ define('SMTP_PORT',     465);
 define('SMTP_USERNAME', 'web@barbieeglamsalonandacademy.com');
 define('SMTP_PASSWORD', '3aT9g*zvQ:Ml');
 define('SMTP_FROM',     'web@barbieeglamsalonandacademy.com');
-define('SMTP_FROM_NAME','Barbie-E Glam');
+define('SMTP_FROM_NAME','PRIARA SCHOOL OF BEAUTY AND SALON');
 define('MAIL_TO',       'barbieedollsalon@gmail.com');
 define('DB_PATH',       __DIR__ . '/../data/inquiries.db');
 

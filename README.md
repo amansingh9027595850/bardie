@@ -1,4 +1,4 @@
-# Barbie-E Glam
+# PRIARA SCHOOL OF BEAUTY AND SALON
 
 Salon website built with React + TanStack Router + Tailwind. Contact form goes through PHPMailer (Hostinger SMTP) and every submission gets logged to SQLite so nothing gets lost even if mail fails.
 

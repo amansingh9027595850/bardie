@@ -303,7 +303,7 @@ export const PRE_BRIDAL_PACKAGES = [
 
 export const FOOTER_DATA = {
 	brand: {
-		name: "PRIARA school Of beauty and salon",
+		name: "PRIARA SCHOOL OF BEAUTY AND SALON",
 		tagline: "",
 		description:
 			"Where luxury meets expertise. Elevating beauty through exceptional service and professional education since 2026.",
@@ -313,7 +313,7 @@ export const FOOTER_DATA = {
 		{
 			name: "Instagram",
 			icon: Instagram,
-			url: "https://www.instagram.com/barbieeglam_salon_by_arohikunj?igsh=MWVvMGI1MmVrb2ZrdA%3D%3D&utm_source=qr",
+			url: "https://www.instagram.com/priaraschoolofbeauty?igsh=MWVvMGI1MmVrb2ZrdA==",
 		},
 		{
 			name: "Facebook",
@@ -369,7 +369,7 @@ export const SOCIAL_WIDGET_ITEMS = [
 	{
 		name: "Instagram",
 		icon: Instagram,
-		href: "https://www.instagram.com/barbieeglam_salon_by_arohikunj?igsh=MWVvMGI1MmVrb2ZrdA%3D%3D&utm_source=qr",
+		href: "https://www.instagram.com/priaraschoolofbeauty?igsh=MWVvMGI1MmVrb2ZrdA==",
 		bgColor: "bg-gradient-to-br from-purple-500 via-pink-500 to-orange-400",
 		hoverScale: "hover:scale-110",
 	},

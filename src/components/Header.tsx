@@ -51,14 +51,14 @@ const Header = () => {
 									isScrolled ? "text-gray-800" : "text-white"
 								}`}
 							>
-								PRIARA school
+								PRIARA SCHOOL
 							</span>
 							<span
 								className={`text-[10px] md:text-xs font-sans tracking-wider uppercase transition-colors leading-none ${
 									isScrolled ? "text-gray-600" : "text-white/80"
 								}`}
 							>
-								Of beauty and salon
+								OF BEAUTY AND SALON
 							</span>
 						</div>
 					</Link>

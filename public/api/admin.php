@@ -7,7 +7,7 @@ define('LOCKOUT_SECONDS', 900);
 define('PER_PAGE',        20);
 define('SESSION_TIMEOUT', 3600);
 
-session_name('barbie_admin');
+session_name('priara_admin');
 session_start();
 
 function isLocked(): bool {
@@ -136,7 +136,7 @@ $pages = max(1, (int)ceil($total / PER_PAGE));
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Barbie-E Glam — Admin</title>
+<title>PRIARA SCHOOL OF BEAUTY AND SALON — Admin</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -298,7 +298,7 @@ $pages = max(1, (int)ceil($total / PER_PAGE));
 <div class="login-wrap">
   <div class="login-card">
     <div class="login-logo">
-      <h1>Barbie-E Glam</h1>
+      <h1>PRIARA SCHOOL OF BEAUTY AND SALON</h1>
       <p>Inquiry Admin</p>
     </div>
     <?php if ($error): ?>

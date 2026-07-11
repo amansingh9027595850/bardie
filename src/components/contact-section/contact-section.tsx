@@ -485,7 +485,7 @@ export function ContactSection() {
 							loading="lazy"
 							referrerPolicy="no-referrer-when-downgrade"
 							className="w-full"
-							title="Barbiee Glam Beauty Salon Location"
+							title="PRIARA SCHOOL OF BEAUTY AND SALON Location"
 						/>
 
 						{/* Map Overlay Info */}
@@ -493,7 +493,7 @@ export function ContactSection() {
 							<div className="flex items-center space-x-3">
 								<div className="w-4 h-4 bg-barbie-pink rounded-full animate-pulse" />
 								<div>
-									<p className="text-gray-800 font-bold">Barbiee Glam</p>
+									<p className="text-gray-800 font-bold">PRIARA SCHOOL OF BEAUTY AND SALON</p>
 									<p className="text-gray-600 text-sm">
 										Your Beauty Destination
 									</p>
